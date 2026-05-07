@@ -1,0 +1,312 @@
+.contact {
+  background: var(--bg-primary);
+  display: flex;
+  align-items: center;
+  padding: 40px 0;
+  position: relative;
+}
+
+.contactContainer {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.contactCard {
+  background: var(--card-bg);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 20px 60px var(--shadow-color);
+  border: 1px solid var(--border-color);
+}
+
+.contactWrapper {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 25px;
+  align-items: start;
+}
+
+.introBadge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: transparent;
+  border: 1px solid #808000;
+  border-radius: 20px;
+  color: #808000;
+  font-size: 0.85rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.contactTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 2.59rem;
+  margin-bottom: 20px;
+}
+
+.contactInfo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.contactIcon {
+  width: 40px;
+  height: 40px;
+  background: transparent;
+  border: 2px solid #808000;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.contactIcon i {
+  font-size: 1.5rem;
+  color: #808000;
+}
+
+.contactLabel {
+  color: #808000;
+  font-size: 0.9rem;
+  margin-bottom: 0;
+}
+
+.contactEmail {
+  color: var(--text-primary);
+  font-size: 1.1rem;
+  font-weight: 500;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.contactEmail:hover {
+  color: #808000;
+}
+
+.contactForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.formRow {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.formRow.twoCols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.formInput,
+.formTextarea {
+  width: 100%;
+  max-width: 100% !important;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border-color);
+  padding: 7px 0;
+  color: var(--text-primary);
+  font-size: 1rem;
+  font-family: 'Poppins', sans-serif;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+}
+
+.formInput.fullWidth {
+  width: 100%;
+  max-width: 100% !important;
+}
+
+.formInput::placeholder,
+.formTextarea::placeholder {
+  color: var(--text-muted);
+}
+
+.formInput:focus,
+.formTextarea:focus {
+  outline: none;
+  border-bottom-color: #808000;
+  background: none;
+}
+
+.formTextarea {
+  resize: vertical;
+  min-height: 80px;
+  max-width: 100%;
+}
+
+.fileUpload {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #666;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.fileUpload:hover {
+  color: #808000;
+}
+
+.fileUpload i {
+  font-size: 1.2rem;
+}
+
+.btnSubmit {
+  background: var(--accent-color);
+  color: var(--bg-primary);
+  border: none;
+  padding: 15px 40px;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  align-self: flex-start;
+}
+
+.btnSubmit:hover {
+  background: var(--accent-hover);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px var(--shadow-color);
+}
+
+@media (max-width: 1200px) {
+  .contactCard {
+    padding: 40px;
+  }
+
+  .contactWrapper {
+    gap: 25px;
+  }
+
+  .contactTitle {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .contactCard {
+    padding: 35px;
+  }
+
+  .contactWrapper {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .contactTitle {
+    font-size: 1.8rem;
+  }
+
+  .formRow.twoCols {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact {
+    padding: 0;
+  }
+
+  .contactContainer {
+    padding: 0;
+  }
+
+  .contactCard {
+    padding: 20px 15px;
+    border-radius: 15px;
+    margin: 0;
+  }
+
+  .contactTitle {
+    font-size: 1.75rem;
+    line-height: 1.3;
+  }
+
+  .formRow {
+    gap: 10px;
+    margin-bottom: 20px;
+  }
+
+  .formRow.twoCols {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .formInput,
+  .formTextarea {
+    font-size: 0.95rem;
+    padding: 10px 0;
+  }
+
+  .btnSubmit {
+    width: 100%;
+    padding: 18px 20px;
+    font-size: 1.1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contactCard {
+    padding: 15px 10px;
+    margin: 0;
+  }
+
+  .contactTitle {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+  }
+
+  .introBadge {
+    font-size: 0.8rem;
+    padding: 6px 15px;
+    margin-bottom: 20px;
+  }
+
+  .contactInfo {
+    gap: 10px;
+  }
+
+  .contactIcon {
+    width: 35px;
+    height: 35px;
+  }
+
+  .contactIcon i {
+    font-size: 1.3rem;
+  }
+
+  .contactEmail {
+    font-size: 1rem;
+  }
+
+  .formRow {
+    margin-bottom: 15px;
+  }
+
+  .formInput,
+  .formTextarea {
+    font-size: 0.9rem;
+    padding: 8px 0;
+  }
+
+  .formTextarea {
+    min-height: 100px;
+  }
+
+  .btnSubmit {
+    padding: 16px 20px;
+    font-size: 1rem;
+  }
+}

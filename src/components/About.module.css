@@ -1,0 +1,175 @@
+.about {
+  display: flex;
+  align-items: center;
+  background: var(--bg-primary);
+  padding: 0;
+  position: relative;
+}
+
+/* About Wrapper - matches hero-content */
+.aboutWrapper {
+  max-width: 900px;
+}
+
+/* About Content */
+.aboutContent {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 20px;
+  align-items: start;
+}
+
+/* Left Content */
+.aboutLeft {
+  padding-top: 20px;
+}
+
+.introBadge {
+  display: inline-block;
+  padding: 8px 20px;
+  background: transparent;
+  border: 1px solid var(--accent-color);
+  border-radius: 20px;
+  color: var(--accent-color);
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.aboutTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 2.59rem;
+  margin-bottom: 20px;
+}
+
+.netflixPortfolio {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 10px;
+  background: #e50914;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.netflixPortfolio:hover {
+  background: #b8070f;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px rgba(229, 9, 20, 0.3);
+}
+
+.btnDownload {
+  padding: 15px 30px;
+  border-radius: 8px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.btnDownload i {
+  color: var(--accent-color);
+}
+
+.btnDownload:hover {
+  border-color: var(--accent-color);
+  color: var(--accent-color);
+  transform: translateY(-2px);
+}
+
+/* Right Content */
+.aboutRight {
+  padding-top: 20px;
+}
+
+.aboutImage {
+  width: 100%;
+  height: 320px;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.aboutImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.aboutText {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.aboutDescription {
+  color: var(--text-secondary);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 1200px) {
+  .aboutContent {
+    gap: 60px;
+  }
+
+  .aboutTitle {
+    font-size: 2.2rem;
+  }
+}
+
+@media (max-width: 968px) {
+  .aboutContent {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .aboutTitle {
+    font-size: 2rem;
+  }
+
+  .aboutImage {
+    height: 500px;
+  }
+
+  .aboutImg {
+    object-fit: cover;
+  }
+}
+
+@media (max-width: 640px) {
+  .about {
+    padding: 0;
+  }
+
+  .aboutContent {
+    gap: 5px;
+  }
+
+  .aboutTitle {
+    font-size: 1.8rem;
+    margin-bottom: 0;
+  }
+
+  .aboutImage {
+    height: 300px;
+  }
+
+  .aboutImg {
+    object-fit: cover;
+  }
+}
